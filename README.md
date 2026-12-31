@@ -213,3 +213,17 @@ The Vite development server will display its local URL in the terminal.
 ## License
 
 This project was developed for academic and educational purposes.
+
+## Project Screenshots
+
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
+
+### Company Dashboard
+![Company Dashboard](screenshots/company-dashboard.png)
+
+### Teacher Dashboard
+![Teacher Dashboard](screenshots/teacher-dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
